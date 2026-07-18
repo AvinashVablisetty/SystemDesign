@@ -1,5 +1,4 @@
 # SystemDesign
-# 🚀 System Design
 
 A comprehensive collection of **System Design concepts, architecture patterns, real-world case studies, interview preparation material, and practical engineering notes**.
 
